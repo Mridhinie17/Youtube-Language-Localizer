@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+requests
+python-dotenv
+youtube-transcript-api
+vosk
+yt-dlp
+deep-translator

@@ -1,0 +1,33 @@
+.yt-widget { font-family: 'Segoe UI', system-ui, sans-serif; max-width: 860px; width: 100%; position: relative; }
+
+.yt-search-bar { display: flex; gap: 10px; margin-bottom: 16px; }
+.yt-search-bar input { flex: 1; padding: 10px 16px; font-size: 15px; border: 1.5px solid #d1d5db; border-radius: 8px; outline: none; }
+.yt-search-bar input:focus { border-color: #2563eb; }
+.yt-search-bar button { padding: 10px 22px; background: #2563eb; color: #fff; border: none; border-radius: 8px; font-size: 15px; font-weight: 500; cursor: pointer; }
+.yt-search-bar button:hover { background: #1d4ed8; }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+
+.yt-status { font-size: 14px; color: #6b7280; margin-bottom: 12px; }
+
+.yt-meta { display: flex; gap: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; margin-bottom: 16px; }
+.yt-thumb { width: 140px; height: 80px; object-fit: cover; border-radius: 6px; }
+.yt-meta-title { font-size: 15px; font-weight: 600; margin: 0 0 4px; }
+.yt-meta-channel { font-size: 13px; color: #6b7280; margin: 0 0 8px; }
+.yt-meta-stats { display: flex; gap: 14px; font-size: 13px; }
+
+.yt-overlay { display: flex; justify-content: center; align-items: center; background: rgba(0,0,0,0.45); border-radius: 10px; padding: 40px 20px; margin-bottom: 16px; }
+.yt-overlay[hidden] { display: none; }
+.yt-lang-card { background: #fff; border-radius: 14px; padding: 32px 40px; text-align: center; }
+.yt-lang-title { font-size: 17px; font-weight: 600; margin: 0 0 24px; }
+.yt-lang-options { display: flex; gap: 14px; justify-content: center; }
+.yt-lang-btn { flex: 1; padding: 14px 10px; border: 2px solid #e2e8f0; border-radius: 10px; background: #fff; font-size: 15px; cursor: pointer; }
+.yt-lang-btn:hover { border-color: #2563eb; background: #eff6ff; }
+
+.yt-player-wrap { position: relative; width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 10px; overflow: hidden; }
+.yt-player-wrap[hidden] { display: none; }
+.yt-player-wrap iframe, .yt-player-wrap #yt-iframe-host { position: absolute; inset: 0; width: 100% !important; height: 100% !important; border: none; }
+
+.yt-caption-box { position: absolute; bottom: 48px; left: 50%; transform: translateX(-50%); max-width: 88%; background: rgba(0,0,0,0.72); color: #fff; font-size: clamp(14px, 2.2vw, 20px); line-height: 1.45; padding: 6px 18px; border-radius: 4px; text-align: center; pointer-events: none; z-index: 10; }
+.yt-caption-box[hidden] { display: none; }
+.yt-caption-box.yt-hindi { font-family: 'Noto Sans Devanagari', sans-serif; font-size: clamp(15px, 2.4vw, 22px); }
